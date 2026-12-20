@@ -1,0 +1,6 @@
+{
+  "name": "Freelance Invoice Generator",
+  "description": "A clean, browser-based invoice generator for freelancers with saved clients, three customizable templates, multi-currency totals, payment history, and print-ready PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
